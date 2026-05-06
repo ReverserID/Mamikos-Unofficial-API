@@ -1,0 +1,11 @@
+node_modules/
+dist/
+.env
+.env.local
+*.log
+.session.json
+.cache/
+captures/
+*.pcapng
+*.har
+frida/

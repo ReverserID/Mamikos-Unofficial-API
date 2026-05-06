@@ -1,0 +1,34 @@
+{
+  "name": "mamikos-client",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Reverse-engineered TypeScript client for kay.mamikos.com (register, login, search kost, ajukan sewa, etc.)",
+  "type": "module",
+  "scripts": {
+    "build": "tsc -p .",
+    "typecheck": "tsc -p . --noEmit",
+    "cli": "node --loader ts-node/esm src/cli.ts",
+    "register": "npm run cli -- register",
+    "otp:request": "npm run cli -- otp-request",
+    "otp:check": "npm run cli -- otp-check",
+    "login": "npm run cli -- login",
+    "logout": "npm run cli -- logout",
+    "me": "npm run cli -- profile",
+    "search": "npm run cli -- search",
+    "suggest": "npm run cli -- suggest",
+    "kost": "npm run cli -- kost",
+    "book": "npm run cli -- book"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.5",
+    "undici": "^6.19.8"
+  },
+  "devDependencies": {
+    "@types/node": "^20.14.0",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.5.4"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
